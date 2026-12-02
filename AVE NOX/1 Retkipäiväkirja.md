@@ -5,10 +5,115 @@ tags:
 # Retkipäiväkirja
 
 ### Muistutukset
-- Nuija: feats expa unohtui, 80
 - Länsisterin sotilailla beeffiä Jundin kanssa
+	- Jundista palkkio? Basmalta viesti
 - Edwarf velkaa 800 drakmaa Amun-Ran papille
-- Jundista palkkio? Basmalta viesti
+
+## Kuudestoista retkipäiväkirjan merkintä
+
+IRL pvm 2.12. Kahdestoista päivä aavemailla.
+
+Pelaajat ja hahmot
+- Tu - Edwarf
+- Ju - Nuija
+- Tu - Darth
+
+### Tässä jaksossa
+- Aloitettiin tähtiteltasta
+- Pommit tai muut räjähteet kiinnostaa
+- Basma kertoo, että kaupungin ulkopuolella asuu alkemisti
+- Vimos kertoo tarkemmin
+	- "Decsius on vaarallinen ja iljettävä mies, välttäkää häntä jos vain voitte, hän kuitenkin asuu tuolla noin"
+- Seikkailijat lähtivät matkaan kohti rannikkoa ja erämaata, pois aavikolta
+- Matkalla tuli vastaan hautuumaa jossa Decsius väitetytsi asuu
+- Hautuumaa ei kuitenkaan lähene vaikka kuinka kuljetaan sitä kohti
+- Kierretään hautuumaa ja lähestytään sitä kolmelta eri suunnalta, hautuumaa jää seikkailijoiden väliin
+- Päästään hautuumaalle, siellä on kivistä kasattu röykkiö jossa sisäänkäynti
+- sisäänkäynti johtaa liian pitkään tunneliin
+- Tunneli kiemurtelee ja sisäänkäynti katoaa taakse
+- Takaata kuuluu askelia ja mies ääni saanoo "tervetuloa", soihtu sammuu
+- Heti perään pienet liekit syttyvät ja seikkailijat seisovat upeassa liikkeessä jossa on paljon okkultistista tavaraa ja ihmisten jäänteitä, luita ja sisäelimiä
+- Mies astuu esiin, hienosti pukeutunut keikari, Decsius, paikan omistija ja kauppias
+- Kaupankäntiä
+- Nuija kirjoittaa puumerkinsä verelle johonkin "sopimukseen", saa puhallusputken + nuolia
+- Lähtevät pois
+- ottavat matkalta skorpionin kyytiin myrkkyä varten
+- Tähtitelttaan yöksi, aamulla parantajien luokse kysymään miten saa myrkkyä skorpionista
+- Sitten dunkkuun
+- Varovasti toiseen kerrokseen, Urman luokse
+- Hieno suunnitelma väijytyksen tekemistä varten
+- Hissikuilihuoneessa kuitenkin 4 kultistia
+- TAISTELU
+- Voitettiin, eikä kukaan kuollut
+
+### XP
+
+- Treasure: 
+- Monsters: 800
+- Feats: 2100
+
+| Feat                     | Description                                                       |
+| ------------------------ | ----------------------------------------------------------------- |
+| Löysittekö jotain coolia | Alkemisti, hautausmaa,                                            |
+| Teittekö jotain coolia   | Skorpionin nappaaminen, tehtiin sopimus saatana-alkemistin kanssa |
+
+## Viidestoista retkipäiväkirjan merkintä
+
+IRL pvm 11.11. Yhdeksäs päivä aavemailla.
+
+Pelaajat ja hahmot
+- Jo - ~~Hytty~~ Orso, Piri
+- Tu - Edwarf
+- Iv - Jund
+- Ti - Veli Lenard
+
+### Tässä jaksossa
+- Hytty dead
+- Orso ja Piri ilmestyivät
+- Päivä 10: Veli Lenard chillaa, päivä 11 Veli Lenard työskentelee
+- Päivä 10 ja 11: Edwarf lepää
+- Jundin riikinkukko operaatio, ei pöllinyt riikinkukkoa koska kuului jonkun liikehditää takaata, vaikka ketää ei näkynyt
+
+### XP
+
+- Treasure: 200
+- Monsters:
+- Feats: 4800
+
+| Feat                     | Description                                |
+| ------------------------ | ------------------------------------------ |
+| Löysittekö jotain coolia | Rauniot liittyvät Solikseen                |
+| Teittekö jotain coolia   | Riikinkukko reissu, Veli Lenard käännytys, |
+
+## Neljästoista retkipäiväkirjan merkintä
+
+IRL pvm 28.10. Yhdeksäs päivä aavemailla.
+
+Pelaajat ja hahmot
+- Jo - Hytty
+- Tu - Edwarf
+- Iv - Jund
+- Ti - Veli Lenard
+- Ju - Nuija
+- Tu2 - D'arth
+### Tässä jaksossa
+- Taistelu kysirjöitä vastaan!
+- Oli isoa jättiläis kyrsijää
+- Pienempiä panssaroituja kyrsijöitä
+- Jokin joka näytti Wolfhartilta, se pääsi pakoon
+- Taistelun jälkeen seurue oli pahoin kärsinyt ja lähti etsimään uloskäyntiä
+- Löysi kuitenkin vain lisää kyrsijöitä
+
+### XP
+
+- Treasure: 
+- Monsters: 750
+- Feats: 6000
+
+| Feat                     | Description                                                                                  |
+| ------------------------ | -------------------------------------------------------------------------------------------- |
+| Löysittekö jotain coolia | Iso jäbä (jättiläiset), wolfhartin haarniskaa käyttävä tyyppi                                |
+| Teittekö jotain coolia   | Eeppinen taistelu, jäädytys, Jund ei osunut omiin, Lay on hand, Nuijan akillesjänne leikkaus |
 
 ## Kolmastoista retkipäiväkirjan merkintä
 
@@ -634,7 +739,7 @@ Players and PC:s
 - Takaisin Al-Siirhajariin
 - Myytiin aarteet mitä tuotiin, luuhuilu ja amuletti Busofidelle
 - Myytiin panssarit ja aseet seppä Trisiitille
-- Palkattiin Tähtiteltasta Murdo (Thief) (30gp + 1 osuus) ja Wolfhart (Fighter) (60gp + 0.5 osuus) [Palkkasoturit ja -seikkailijat](/avenox/AVE%20NOX/Palkkasoturit%20ja%20-seikkailijat.html)
+- Palkattiin Tähtiteltasta Murdo (Thief) (30gp + 1 osuus) ja Wolfhart (Fighter) (60gp + 0.5 osuus) [[Palkkasoturit ja -seikkailijat]]
 - Käytiin kasvihuoneessa, Asal parantaja antoi taikanarua vastaan 3 purkkia parannusmömmöä (parantaa 1d6)
 - Uinumaan Tähtiteltan yläkertaan
 - Aamulla takaisin Solikseen palkollisten kanssa
