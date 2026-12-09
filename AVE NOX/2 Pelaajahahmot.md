@@ -12,7 +12,7 @@ tags:
 **Veli Lenard**, paladin, level 1 + Retainer Veli Genard, cleric lvl 2
 **Orso ja Piri**, karhutyyppi
 
-[Palkkasoturit ja -seikkailijat](/avenox/AVE%20NOX/Palkkasoturit%20ja%20-seikkailijat.html)
+[[Palkkasoturit ja -seikkailijat]]
 ## In memoriam
 
 Blaine, Baalin kleeri
