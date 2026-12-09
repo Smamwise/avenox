@@ -9,6 +9,54 @@ tags:
 	- Jundista palkkio? Basmalta viesti
 - Edwarf velkaa 800 drakmaa Amun-Ran papille
 
+## Seitsemästoista retkipäiväkirjan merkintä
+
+IRL pvm 9.12. Kahdestoista päivä aavemailla.
+
+Pelaajat ja hahmot
+- Tu - Edwarf
+- Tu2 - Darth
+- Jo  - Orso ja Piri
+
+### Tässä jaksossa
+
+- Aloitamme toisen kerroksen hissikuiluhuoneesta, karsinan vierestä
+- Seikkailijat haluavat tehdä ylläkön kultistipappia kohtaan ja toteuttavat melkoisen suunnitelman jossa ollaan piilosilla ja leikitään kuollutta
+- Kuitenkin joukko kultistikalastajia pilaa heidän suunnitelmansa
+- Seikkailijat piiloutuvat, kalastajat poimivat tovereidensa ruumiit ja katoavat ääneti pimeyteen
+- Seikkailijat laskeutuvat kerroksen alemmas, kolmanteen kerrokseen
+- Pohjoisesta kuuluu uskonnollista laulua
+- Seikkailijat piiloutuvat, laulu tulee lähemmäs
+- Laulu tulee aivan Orson lähelle, ja seuraavaksi Orsoa osuu ketkukuulanuija
+- Orson kuolonkorinoiden keskellä Edwarf laskeutuu huoneeseen ja valaisee sen, Darth ampuu jääsäteellä ohi, Piri hyökkää mutta ei osu
+- Pappi tainnuttaa Pirin yhdellä iskulla
+- Seuraa taistelu
+- Seikkailijat voittavat, Orso ja Piri selvisivat vaikka saivatkin turpaan
+- Etelän talvilaisten kortteli kiinnostaa, tutkitaan barrikadia
+- Barrikadia ympäröi erilaisia koristeita, selvästi tarkoituksena pyhittää esti jotain pahaa vastaan ja pitää paha sisällä
+- Seikkalijamme tunkeutuvat barrikaadista kuitenkin läpi
+- Sisällä on ajan unohtama sali, kaikki on kuivaa ja pölyistä, yhden oviaukon yläpuolella on verellä maalatut silmät jotka seuraavat
+- Huoneen nurkassa on huussin rauniot ja siellä kallo, kallossa onkin jokin otus joka yrittää kiivetä seikkailijoiden päälle ja ottaa niistä kiinni, siitä on vaikea päästä eroon
+- Darth, Orso ja Piri menevät tutkimaan silmien alta avautuvaa dormitoriota
+- Edwarf tutkii huussia, löytää tekstin "varokaa pimeydessä olevia silmiä"
+- Edwarf juoksee toverinsa kiinni ja kertoo tästä
+- Pimeydessä välkähtää jotain soihdun valoa vasten
+- Seikkailijat avaavat yhden makuuhuoneen oven, se on täynnä luita
+- Haluavat kerätä luut mukaan
+- Luista paljastuu lisää outoja rapuotuksia
+- Pakoon, ovi kiinni ja hengähdys
+
+### XP
+
+- Treasure: 
+- Monsters: 400
+- Feats: 7 * 100 * 3
+
+| Feat                     | Description                                                                                               |
+| ------------------------ | --------------------------------------------------------------------------------------------------------- |
+| Löysittekö jotain coolia | Uusi alue etelässä, suljettu talvilaiset, pääkallo-otus, silmiä pimeydessä, URMA VALEHTELI, taikova pappi |
+| Teittekö jotain coolia   | Ylläkkösuunnitelma                                                                                        |
+
 ## Kuudestoista retkipäiväkirjan merkintä
 
 IRL pvm 2.12. Kahdestoista päivä aavemailla.
@@ -739,7 +787,7 @@ Players and PC:s
 - Takaisin Al-Siirhajariin
 - Myytiin aarteet mitä tuotiin, luuhuilu ja amuletti Busofidelle
 - Myytiin panssarit ja aseet seppä Trisiitille
-- Palkattiin Tähtiteltasta Murdo (Thief) (30gp + 1 osuus) ja Wolfhart (Fighter) (60gp + 0.5 osuus) [Palkkasoturit ja -seikkailijat](/avenox/AVE%20NOX/Palkkasoturit%20ja%20-seikkailijat.html)
+- Palkattiin Tähtiteltasta Murdo (Thief) (30gp + 1 osuus) ja Wolfhart (Fighter) (60gp + 0.5 osuus) [[Palkkasoturit ja -seikkailijat]]
 - Käytiin kasvihuoneessa, Asal parantaja antoi taikanarua vastaan 3 purkkia parannusmömmöä (parantaa 1d6)
 - Uinumaan Tähtiteltan yläkertaan
 - Aamulla takaisin Solikseen palkollisten kanssa
